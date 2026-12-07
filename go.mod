@@ -3,7 +3,7 @@ module github.com/helgesverre/dbdump
 go 1.26.1
 
 require (
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/go-sql-driver/mysql v1.10.2
 	github.com/klauspost/compress v1.20.5
 	github.com/spf13/cobra v1.10.2
